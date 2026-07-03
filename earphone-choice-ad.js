@@ -24,34 +24,34 @@ const questions = [
 
 const resultCopy = {
   glow: {
-    title: "あなたにいちばん推したいのは、\nこのうるツヤコスメ。",
-    text: "やわらかい印象と、きらっとした可愛さが似合うあなたへ。",
-    highlight: "うるツヤ仕上げで、印象まで明るく見せる",
-    highlightText: "診断結果と相性のいい“主役級”アイテムとして、今の気分にぴったりなコスメを前面に出しています。",
+    title: "あなたに合うのは、\nこのうるツヤコスメ。",
+    text: "やわらかい雰囲気にしたい日や、顔色を明るく見せたい日に。ひと塗りでツヤ感を楽しめるリップティントです。",
+    highlight: "ひと塗りで、顔まわりが明るく見えやすい",
+    highlightText: "発色がきれいで、普段のメイクに取り入れやすい仕上がりです。",
     productName: "うるツヤ リップティント",
-    productDesc: "ぽっと色づく発色と、みずみずしいツヤ感がポイント。ひと塗りで“かわいい”をつくる定番アイテム。",
+    productDesc: "ぽっと色づく発色と、みずみずしいツヤ感が特長。普段使いしやすい定番アイテムです。",
     productImage: "./cosmetics-glow-product.png",
     productLink: "https://example.com/cosme-glow",
     points: ["高発色で顔色がパッと明るい", "みずみずしいツヤが長く続く", "持ち歩きやすくて毎日使いやすい"],
   },
   matte: {
-    title: "あなたにいちばん推したいのは、\nこのさらふわコスメ。",
-    text: "すっきりした印象と、毎日使いやすい実用感を重視するあなたへ。落ち着いたのにちゃんと映える、頼れる1本です。",
-    highlight: "さらっと仕上がって、きれい見えがすぐ完成",
-    highlightText: "実用性と見た目の両方をしっかり押し出せるようにしています。",
+    title: "あなたに合うのは、\nこのさらふわコスメ。",
+    text: "すっきり見せたい日や、メイクを軽く整えたい日に。さらっとなじんで、毎日使いやすいフェイスパウダーです。",
+    highlight: "さらっと仕上がって、テカリをおさえやすい",
+    highlightText: "朝の仕上げに使いやすく、持ち歩きにも向いています。",
     productName: "ふわマット フェイスパウダー",
-    productDesc: "さらっと仕上がる質感で、やさしい雰囲気をつくるアイテム。朝のメイクを時短で整えたい人にもおすすめ。",
+    productDesc: "軽い質感でなじみやすく、やさしい雰囲気に見せやすいパウダーです。",
     productImage: "./cosmetics-matte-product.png",
     productLink: "https://example.com/cosme-matte",
     points: ["テカりをおさえてきれい見え", "毎日使いやすい軽い仕上がり", "シーンを選ばず合わせやすい"],
   },
   tie: {
-    title: "あなたにいちばん推したいのは、この気分で選べるコスメ。",
-    text: "ツヤもマットもどちらも似合うあなたへ。1つで印象を変えられます。",
+    title: "気分で選びやすい、\nこのコスメセット。",
+    text: "ツヤもマットも気分で使い分けやすいあなたへ。シーンに合わせて仕上がりを変えられるセットです。",
     highlight: "その日の気分で、仕上がりを切り替えられる",
-    highlightText: "印象を変えられます。",
+    highlightText: "ツヤとマットを両方試しやすく、1つあると使い分けしやすいです。",
     productName: "きらふわ ビューティーセット",
-    productDesc: "ツヤもマットも楽しめる、気分で選べるミックスセット。ひとつで印象チェンジできるのが魅力。",
+    productDesc: "ツヤもマットも楽しめる、気分で使い分けしやすいミックスセットです。",
     productImage: "./cosmetics-tie-product.png",
     productLink: "https://example.com/cosme-set",
     points: ["気分に合わせて使い分けできる", "1つで印象チェンジが楽しめる", "はじめてでも選びやすい"],
@@ -103,7 +103,7 @@ function renderResult() {
   matteScoreEl.textContent = scores.matte;
 
   if (step < questions.length) {
-    resultTitle.textContent = "質問に答えると、ぴったりの1本が見えてくる";
+    resultTitle.textContent = "質問に答えると、自分に合う1本が見えてくる";
     resultText.textContent = "左か右を選ぶたびに、あなたに合うコスメの方向が少しずつはっきりするよ。";
     return;
   }
