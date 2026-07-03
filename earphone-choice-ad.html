@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Cosmetics Choice Ad</title>
+  <link rel="stylesheet" href="./earphone-choice-ad.css" />
+  <script defer src="./earphone-choice-ad.js"></script>
+</head>
+
+<body>
+  <main class="app">
+    <section class="phone">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-dot"></span>
+          <span>COSME CHOICE</span>
+        </div>
+        <div id="progressText" class="progress-text">1 / 3</div>
+      </header>
+
+      <div class="screen-stack">
+        <section id="quizScreen" class="screen screen-quiz">
+          <div class="hero">
+            <div class="hero-image">
+              <img src="./cosmetics-choice-hero.png"
+                alt="Pastel cosmetics arrangement with lipstick, blush, tint, and skincare bottle" />
+              <div class="hero-tag">NEW BEAUTY DROP</div>
+            </div>
+
+            <div class="hero-copy">
+              <p class="eyebrow">きゅんとするコスメ診断</p>
+              <h1 id="questionText">ツヤ感は、好き?</h1>
+              <p id="leadText" class="lead">
+                仕上がりの印象で、似合うコスメの方向が変わるよ。
+              </p>
+            </div>
+          </div>
+
+          <section class="choices" aria-label="コスメの質問">
+            <button id="rightChoice" class="choice choice-right" type="button">
+              <span class="choice-side">YES</span>
+              <span class="choice-text">ツヤっぽくて、やわらかい雰囲気が好き</span>
+            </button>
+            <button id="leftChoice" class="choice choice-left" type="button">
+              <span class="choice-side">NO</span>
+              <span class="choice-text">さらっとした質感が好き</span>
+            </button>
+          </section>
+        </section>
+
+        <section id="resultScreen" class="screen screen-result" aria-live="polite" aria-hidden="true">
+          <div class="result-topline">
+            <div class="result-badge">OFFICIAL RECOMMEND</div>
+            <div class="result-chip">BEST MATCH</div>
+          </div>
+          <h2 id="resultTitle">質問に答えると、雰囲気が見えてくる</h2>
+          <p id="resultText">左か右を選ぶたびに、あなたに合うコスメの方向が少しずつはっきりするよ。</p>
+
+          <div class="result-highlight">
+            <p id="resultHighlight" class="result-highlight-title">あなたに今いちばん推したい1本</p>
+            <p id="resultHighlightText" class="result-highlight-text">ここに、商品の強みとおすすめ理由が大きく入ります。</p>
+          </div>
+
+          <article class="product-card">
+            <img id="productImage" class="product-image" src="./cosmetics-glow-product.png"
+              alt="Recommended cosmetic product" />
+            <div class="product-copy">
+              <p class="product-kicker">OUR PRODUCT</p>
+              <h3 id="productName">うるツヤ リップティント</h3>
+              <p id="productDesc">やわらかなツヤと、ぽっと色づく発色がかわいい定番アイテム。</p>
+              <div class="feature-row" aria-label="商品の特徴">
+                <span class="feature-pill">高発色</span>
+                <span class="feature-pill">うるおい感</span>
+                <span class="feature-pill">持ち歩きやすい</span>
+              </div>
+              <a id="productLink" class="product-link" href="https://example.com/cosme-glow" target="_blank"
+                rel="noreferrer">公式ページでチェック</a>
+            </div>
+          </article>
+
+          <div class="result-sell">
+            <div class="sell-copy">
+              <p class="sell-label">WHY IT WORKS</p>
+              <ul class="sell-list">
+                <li id="sellPoint1">あなたの選び方に合わせて、似合う方向をしっかり提案</li>
+                <li id="sellPoint2">毎日使いやすいのに、印象はちゃんと華やか</li>
+                <li id="sellPoint3">広告として見ても、商品そのものが伝わりやすい</li>
+              </ul>
+            </div>
+            <div class="sell-quote">
+              <span>NOW ON AIR</span>
+              <strong>気になった瞬間に、そのまま見に行ける</strong>
+            </div>
+          </div>
+
+          <div class="mini-row">
+            <div id="glowScore" class="mini-card mini-glow">
+              <span>GLOW</span>
+              <strong>0</strong>
+            </div>
+            <div id="matteScore" class="mini-card mini-matte">
+              <span>MATTE</span>
+              <strong>0</strong>
+            </div>
+          </div>
+
+          <button id="resetBtn" class="reset-btn" type="button">もう一度診断する</button>
+        </section>
+      </div>
+    </section>
+  </main>
+</body>
+
+</html>
