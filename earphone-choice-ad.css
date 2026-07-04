@@ -1,16 +1,18 @@
 :root {
-  color-scheme: dark;
-  --bg0: #130914;
-  --bg1: #281026;
-  --text: #fff3fb;
-  --muted: rgba(255, 243, 251, 0.76);
-  --panel: rgba(255, 255, 255, 0.05);
-  --line: rgba(255, 255, 255, 0.12);
+  color-scheme: light;
+  --bg0: #fff2f8;
+  --bg1: #f3ecff;
+  --text: #4a1f3d;
+  --muted: rgba(74, 31, 61, 0.68);
+  --panel: rgba(255, 255, 255, 0.72);
+  --line: rgba(120, 40, 90, 0.12);
   --glow: #ff4fa6;
   --glow-soft: #ff87bf;
   --matte: #b07cff;
   --matte-soft: #7d67ff;
-  --shadow: 0 28px 90px rgba(11, 2, 12, 0.46);
+  --ink-pink: #ff2f92;
+  --ink-purple: #8a5cff;
+  --shadow: 0 28px 80px rgba(240, 150, 195, 0.34);
 }
 
 * {
@@ -33,10 +35,10 @@ body {
   -webkit-font-smoothing: antialiased;
   font-synthesis-weight: none;
   background:
-    radial-gradient(circle at 15% 12%, rgba(255, 79, 166, 0.24), transparent 20%),
-    radial-gradient(circle at 86% 18%, rgba(176, 124, 255, 0.24), transparent 22%),
-    radial-gradient(circle at 50% 100%, rgba(255, 135, 191, 0.14), transparent 24%),
-    linear-gradient(160deg, #1a0b1b 0%, var(--bg0) 44%, var(--bg1) 100%);
+    radial-gradient(circle at 15% 12%, rgba(255, 79, 166, 0.18), transparent 22%),
+    radial-gradient(circle at 86% 18%, rgba(176, 124, 255, 0.18), transparent 24%),
+    radial-gradient(circle at 50% 100%, rgba(255, 135, 191, 0.16), transparent 26%),
+    linear-gradient(160deg, #fff6fb 0%, var(--bg0) 46%, var(--bg1) 100%);
 }
 
 body::before {
@@ -44,13 +46,13 @@ body::before {
   position: fixed;
   inset: 0;
   background-image:
-    radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.48) 0 2px, transparent 3px),
-    radial-gradient(circle at 78% 14%, rgba(255, 255, 255, 0.42) 0 2px, transparent 3px),
-    radial-gradient(circle at 70% 66%, rgba(255, 255, 255, 0.32) 0 2px, transparent 3px),
-    linear-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+    radial-gradient(circle at 20% 20%, rgba(255, 130, 190, 0.55) 0 2px, transparent 3px),
+    radial-gradient(circle at 78% 14%, rgba(180, 130, 255, 0.5) 0 2px, transparent 3px),
+    radial-gradient(circle at 70% 66%, rgba(255, 150, 200, 0.42) 0 2px, transparent 3px),
+    linear-gradient(rgba(120, 40, 90, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(120, 40, 90, 0.05) 1px, transparent 1px);
   background-size: 100% 100%, 100% 100%, 100% 100%, 30px 30px, 30px 30px;
-  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.38), transparent 86%);
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.32), transparent 86%);
   pointer-events: none;
 }
 
@@ -70,10 +72,10 @@ body::before {
   gap: 8px;
   padding: 10px;
   border-radius: 38px;
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.85);
   background:
-    linear-gradient(180deg, rgba(18, 8, 20, 0.94), rgba(9, 5, 10, 0.92)),
-    rgba(255, 255, 255, 0.03);
+    linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(255, 246, 251, 0.92)),
+    rgba(255, 255, 255, 0.6);
   box-shadow: var(--shadow);
   overflow: hidden;
 }
@@ -134,7 +136,7 @@ body::before {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  color: rgba(255, 243, 251, 0.9);
+  color: rgba(74, 31, 61, 0.88);
 }
 
 .brand-dot {
@@ -142,11 +144,11 @@ body::before {
   height: 10px;
   border-radius: 50%;
   background: linear-gradient(135deg, var(--glow), var(--matte));
-  box-shadow: 0 0 16px rgba(255, 79, 166, 0.45);
+  box-shadow: 0 0 16px rgba(255, 79, 166, 0.4);
 }
 
 .progress-text {
-  color: rgba(255, 243, 251, 0.68);
+  color: rgba(74, 31, 61, 0.5);
 }
 
 .hero {
@@ -161,9 +163,9 @@ body::before {
   max-height: 138px;
   border-radius: 28px;
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  background: linear-gradient(160deg, rgba(255, 79, 166, 0.14), rgba(176, 124, 255, 0.14));
-  box-shadow: 0 18px 38px rgba(8, 2, 8, 0.32);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  background: linear-gradient(160deg, rgba(255, 79, 166, 0.12), rgba(176, 124, 255, 0.12));
+  box-shadow: 0 16px 34px rgba(240, 150, 195, 0.28);
 }
 
 .hero-image img {
@@ -179,8 +181,8 @@ body::before {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.04)),
-    linear-gradient(180deg, transparent 56%, rgba(8, 2, 8, 0.32));
+    linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02)),
+    linear-gradient(180deg, transparent 62%, rgba(120, 40, 90, 0.14));
   pointer-events: none;
 }
 
@@ -191,8 +193,8 @@ body::before {
   z-index: 1;
   padding: 7px 10px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.16);
-  color: rgba(255, 243, 251, 0.94);
+  background: rgba(255, 255, 255, 0.62);
+  color: #b3236e;
   font-size: 0.65rem;
   font-weight: 900;
   letter-spacing: 0.18em;
@@ -208,7 +210,7 @@ body::before {
 
 .eyebrow {
   margin: 0;
-  color: #ff87bf;
+  color: var(--ink-pink);
   font-size: 0.7rem;
   font-weight: 900;
   letter-spacing: 0.24em;
@@ -255,8 +257,8 @@ h1 {
   cursor: pointer;
   text-align: left;
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.16),
-    0 16px 30px rgba(8, 2, 8, 0.24);
+    inset 0 1px 0 rgba(255, 255, 255, 0.3),
+    0 16px 30px rgba(240, 150, 195, 0.3);
   transition: transform 160ms ease, filter 160ms ease, box-shadow 160ms ease;
   position: relative;
   overflow: hidden;
@@ -270,7 +272,7 @@ h1 {
   width: 92px;
   height: 92px;
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.16);
   filter: blur(2px);
 }
 
@@ -285,12 +287,12 @@ h1 {
 
 .choice-left {
   background:
-    linear-gradient(135deg, rgba(255, 79, 166, 0.98), rgba(255, 135, 191, 0.98));
+    linear-gradient(135deg, rgba(255, 99, 176, 0.98), rgba(255, 145, 197, 0.98));
 }
 
 .choice-right {
   background:
-    linear-gradient(135deg, rgba(176, 124, 255, 0.98), rgba(109, 86, 255, 0.98));
+    linear-gradient(135deg, rgba(176, 124, 255, 0.98), rgba(129, 106, 255, 0.98));
 }
 
 .choice-side {
@@ -300,11 +302,11 @@ h1 {
   width: fit-content;
   padding: 7px 11px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.26);
   font-size: 0.72rem;
   font-weight: 900;
   letter-spacing: 0.22em;
-  opacity: 0.94;
+  opacity: 0.96;
 }
 
 .choice-text {
@@ -323,11 +325,11 @@ h1 {
   gap: 10px;
   padding: 12px;
   border-radius: 24px;
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  border: 1px solid var(--line);
   background:
-    radial-gradient(circle at 18% 0%, rgba(255, 79, 166, 0.2), transparent 24%),
-    radial-gradient(circle at 84% 6%, rgba(176, 124, 255, 0.22), transparent 26%),
-    linear-gradient(180deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.04));
+    radial-gradient(circle at 18% 0%, rgba(255, 79, 166, 0.12), transparent 26%),
+    radial-gradient(circle at 84% 6%, rgba(176, 124, 255, 0.12), transparent 28%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(255, 250, 253, 0.86));
 }
 
 .screen-result .result {
@@ -345,8 +347,8 @@ h1 {
   width: fit-content;
   padding: 7px 10px;
   border-radius: 999px;
-  background: linear-gradient(135deg, rgba(255, 79, 166, 0.24), rgba(176, 124, 255, 0.24));
-  color: rgba(255, 243, 251, 0.9);
+  background: linear-gradient(135deg, rgba(255, 79, 166, 0.16), rgba(176, 124, 255, 0.16));
+  color: #b3236e;
   font-size: 0.65rem;
   font-weight: 900;
   letter-spacing: 0.2em;
@@ -357,8 +359,8 @@ h1 {
   margin-left: auto;
   padding: 7px 10px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.12);
-  color: rgba(255, 243, 251, 0.92);
+  background: rgba(120, 40, 90, 0.08);
+  color: rgba(74, 31, 61, 0.7);
   font-size: 0.64rem;
   font-weight: 900;
   letter-spacing: 0.18em;
@@ -374,7 +376,7 @@ h1 {
 
 #resultText {
   margin: 0;
-  color: rgba(255, 243, 251, 0.78);
+  color: rgba(74, 31, 61, 0.72);
   font-size: 0.88rem;
   line-height: 1.52;
 }
@@ -385,10 +387,10 @@ h1 {
   gap: 5px;
   padding: 11px 12px;
   border-radius: 22px;
-  border: 1px solid rgba(255, 255, 255, 0.11);
+  border: 1px solid rgba(255, 130, 190, 0.24);
   background:
-    linear-gradient(135deg, rgba(255, 79, 166, 0.18), rgba(176, 124, 255, 0.12)),
-    rgba(255, 255, 255, 0.04);
+    linear-gradient(135deg, rgba(255, 79, 166, 0.12), rgba(176, 124, 255, 0.1)),
+    rgba(255, 255, 255, 0.7);
 }
 
 .result-highlight-title {
@@ -396,13 +398,13 @@ h1 {
   font-size: 0.76rem;
   font-weight: 900;
   letter-spacing: 0.16em;
-  color: #ff9fcd;
+  color: var(--ink-pink);
   text-transform: uppercase;
 }
 
 .result-highlight-text {
   margin: 0;
-  color: rgba(255, 243, 251, 0.84);
+  color: rgba(74, 31, 61, 0.78);
   font-size: 0.82rem;
   line-height: 1.45;
 }
@@ -413,11 +415,11 @@ h1 {
   gap: 10px;
   padding: 11px;
   border-radius: 24px;
-  border: 1px solid rgba(255, 255, 255, 0.13);
+  border: 1px solid rgba(255, 255, 255, 0.9);
   background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.035)),
-    rgba(255, 255, 255, 0.03);
-  box-shadow: 0 18px 34px rgba(8, 2, 8, 0.22);
+    linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(255, 250, 253, 0.9)),
+    rgba(255, 255, 255, 0.8);
+  box-shadow: 0 16px 32px rgba(240, 150, 195, 0.22);
 }
 
 .product-image {
@@ -427,7 +429,7 @@ h1 {
   object-fit: cover;
   object-position: center;
   display: block;
-  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.28);
+  box-shadow: 0 12px 24px rgba(200, 130, 175, 0.28);
 }
 
 .product-copy {
@@ -442,7 +444,7 @@ h1 {
   font-size: 0.64rem;
   font-weight: 900;
   letter-spacing: 0.18em;
-  color: #ff9fcd;
+  color: var(--ink-pink);
 }
 
 .product-copy h3 {
@@ -456,7 +458,7 @@ h1 {
   margin: 0;
   font-size: 0.79rem;
   line-height: 1.48;
-  color: rgba(255, 243, 251, 0.76);
+  color: rgba(74, 31, 61, 0.7);
 }
 
 .feature-row {
@@ -472,8 +474,8 @@ h1 {
   justify-content: center;
   padding: 6px 9px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.1);
-  color: rgba(255, 243, 251, 0.9);
+  background: rgba(255, 79, 166, 0.1);
+  color: #b3236e;
   font-size: 0.62rem;
   font-weight: 900;
   letter-spacing: 0.1em;
@@ -490,7 +492,7 @@ h1 {
   font-size: 0.74rem;
   font-weight: 900;
   letter-spacing: 0.1em;
-  box-shadow: 0 14px 26px rgba(255, 79, 166, 0.28);
+  box-shadow: 0 14px 26px rgba(255, 79, 166, 0.3);
 }
 
 .result-sell {
@@ -499,13 +501,13 @@ h1 {
   gap: 9px;
   padding: 11px 12px;
   border-radius: 22px;
-  border: 1px solid rgba(255, 255, 255, 0.11);
-  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.66);
 }
 
 .sell-label {
   margin: 0 0 6px;
-  color: #d8b8ff;
+  color: var(--ink-purple);
   font-size: 0.64rem;
   font-weight: 900;
   letter-spacing: 0.2em;
@@ -514,7 +516,7 @@ h1 {
 .sell-list {
   margin: 0;
   padding-left: 1.05em;
-  color: rgba(255, 243, 251, 0.82);
+  color: rgba(74, 31, 61, 0.8);
   font-size: 0.78rem;
   line-height: 1.45;
 }
@@ -529,15 +531,15 @@ h1 {
   padding: 9px 10px;
   border-radius: 18px;
   background:
-    linear-gradient(135deg, rgba(255, 79, 166, 0.2), rgba(176, 124, 255, 0.18)),
-    rgba(255, 255, 255, 0.04);
+    linear-gradient(135deg, rgba(255, 79, 166, 0.14), rgba(176, 124, 255, 0.12)),
+    rgba(255, 255, 255, 0.7);
 }
 
 .sell-quote span {
   font-size: 0.62rem;
   font-weight: 900;
   letter-spacing: 0.18em;
-  color: #ffb5d8;
+  color: var(--ink-pink);
 }
 
 .sell-quote strong {
@@ -559,7 +561,7 @@ h1 {
   gap: 8px;
   padding: 10px 12px;
   border-radius: 18px;
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.85);
 }
 
 .mini-card span {
@@ -574,21 +576,21 @@ h1 {
 }
 
 .mini-glow {
-  background: linear-gradient(135deg, rgba(255, 79, 166, 0.18), rgba(255, 135, 191, 0.1));
+  background: linear-gradient(135deg, rgba(255, 79, 166, 0.16), rgba(255, 135, 191, 0.08));
 }
 
 .mini-glow span,
 .mini-glow strong {
-  color: #ff9bca;
+  color: var(--ink-pink);
 }
 
 .mini-matte {
-  background: linear-gradient(135deg, rgba(176, 124, 255, 0.18), rgba(109, 86, 255, 0.1));
+  background: linear-gradient(135deg, rgba(176, 124, 255, 0.16), rgba(109, 86, 255, 0.08));
 }
 
 .mini-matte span,
 .mini-matte strong {
-  color: #d0b3ff;
+  color: var(--ink-purple);
 }
 
 .reset-btn {
@@ -601,7 +603,7 @@ h1 {
   font: inherit;
   font-weight: 900;
   cursor: pointer;
-  box-shadow: 0 14px 30px rgba(255, 79, 166, 0.2);
+  box-shadow: 0 14px 30px rgba(255, 79, 166, 0.24);
 }
 
 @media (max-height: 760px) {
